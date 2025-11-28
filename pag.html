@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trans Viral - Agencia de Marketing Digital</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: #1e1e2f;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #2d2d44;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffb400;
+    }
+
+    section {
+      padding: 40px;
+      background-color: white;
+      margin: 20px auto;
+      width: 80%;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #1e1e2f;
+    }
+
+    .paquetes, .empleados, .sugerencias {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .paquete, .empleado, .sugerencia {
+      background-color: #eee;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    .paquete {
+      background-color: #ffb400;
+      color: #1e1e2f;
+    }
+
+    input[type="text"], input[type="tel"], textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background-color: #2b2250;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #5549a1;
+    }
+
+    footer {
+      background-color: #1e1e2f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body style="background-image: url(kk.jpg);background-size: cover; background-repeat: no-repeat; background-attachment: fixed;">
+
+  <header>
+    <h1>Trans Viral</h1>
+    <p>Impulsamos tu negocio en el mundo digital</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#empleados">Equipo</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#sugerencias">Sugerencias</a>
+  </nav>
+
+  <!-- INICIO -->
+  <section id="inicio">
+    <h2>Nuestra Visión</h2>
+    <p>Ser la agencia de marketing digital más reconocida por su innovación y resultados, ayudando a las empresas a alcanzar su máximo potencial en el mundo online.</p>
+
+    <h2>Nuestra Misión</h2>
+    <p>Brindar estrategias de marketing digital efectivas y personalizadas para mejorar la presencia y las ventas de nuestros clientes en internet.</p>
+
+    <h2>Paquetes</h2>
+    <div class="paquetes">
+      <div class="paquete">
+        <h3>Paquete Básico</h3>
+        <p>Gestión de redes sociales y diseño básico de anuncios.</p>
+        <p><strong>$1,500 MXN/mes</strong></p>
+      </div>
+      <div class="paquete">
+        <h3>Paquete Empresarial</h3>
+        <p>SEO, manejo de redes y publicidad en Google.</p>
+        <p><strong>$3,000 MXN/mes</strong></p>
+      </div>
+      <div class="paquete">
+        <h3>Paquete Premium</h3>
+        <p>Estrategia completa con contenido audiovisual y branding.</p>
+        <p><strong>$5,000 MXN/mes</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMPLEADOS -->
+  <section id="empleados">
+    <h2>Nuestro Equipo</h2>
+    <p>Conoce a los especialistas que hacen realidad tu crecimiento digital.</p>
+
+    <div class="empleados">
+      <div class="empleado">
+        <h3>Emiliano Aradith Betancourt Cruz</h3>
+        <p>Diseñador Gráfico y especialista en branding.</p>
+      </div>
+      <div class="empleado">
+        <h3>Enrique Tirado Ortiz</h3>
+        <p>Experto en SEO y campañas publicitarias.</p>
+      </div>
+      <div class="empleado">
+        <h3>Martin Garcia Lopez</h3>
+        <p>Community Manager y estratega en redes sociales.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Tienes dudas o quieres una cotización? Déjanos tu número y te contactaremos.</p>
+
+    <form>
+      <label for="telefono">Número telefónico:</label>
+      <input type="tel" id="telefono" name="telefono" placeholder="Ej. +52 555 123 4567" required>
+
+      <label for="mensaje">Mensaje (opcional):</label>
+      <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- SUGERENCIAS -->
+  <section id="sugerencias">
+    <h2>Sugerencias y Contactos</h2>
+    <p>Tu opinión es importante para seguir mejorando.</p>
+
+    <div class="sugerencias">
+      <div class="sugerencia">
+        <h3>Atención al Cliente</h3>
+        <p>contacto@transviral.com</p>
+        <p>+52 232 112 0735</p>
+      </div>
+
+      <div class="sugerencia">
+        <h3>Sugerencias</h3>
+        <textarea rows="5" placeholder="Escribe aquí tus sugerencias..."></textarea>
+        <button style="margin-top: 10px;">Enviar</button>
+      </div>
+
+      <div class="sugerencia">
+        <h3>Soporte Técnico</h3>
+        <p>soporte@transviral.com</p>
+        <p>+52 235 112 7816</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Trans Viral. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
